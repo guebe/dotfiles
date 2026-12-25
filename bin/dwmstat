@@ -1,6 +1,16 @@
 #!/bin/sh
 
-CAPACITY=$(cat "/sys/class/power_supply/BAT0/capacity" 2>/dev/null || echo "N/A")
-DATE=$(date '+%D %R')
+while true; do
+    CAPACITY=$(cat "/sys/class/power_supply/BAT0/capacity")
+    STATUS=$(cat "/sys/class/power_supply/BAT0/status")
+    DATE=$(date '+%D %R')
 
-xsetroot -name "$CAPACITY% | $DATE"
+    if [ "$CAPACITY" -le 5 ]; then
+        BATTERY="*** LOW BATTERY ***: "
+    else
+        BATTERY="BAT: "
+    fi
+
+    xsetroot -name "$BATTERY $CAPACITY% $STATUS | $DATE"
+    sleep 10
+done
