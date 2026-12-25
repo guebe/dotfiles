@@ -1,0 +1,4 @@
+eval "$(zoxide init bash)"
+source /usr/share/doc/fzf/examples/key-bindings.bash
+alias sudo='doas'
+export PATH="$PATH:/var/lib/flatpak/exports/bin:$HOME/.platformio/penv/bin"
