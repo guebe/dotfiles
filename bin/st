@@ -1,0 +1,5 @@
+#!/bin/sh
+#exec /usr/local/bin/st.bin -f "Terminus (TTF):pixelsize=28" "$@"
+#exec /usr/local/bin/st.bin -f "Iosevka Fixed:size=20" "$@"
+#exec /usr/local/bin/st.bin -f "Iosevka-20" "$@"
+exec /usr/local/bin/st.bin -f "JetBrains Mono:size=18"
