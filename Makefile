@@ -7,7 +7,7 @@ help:
 install: ## install packages
 	$(SUDO) cp -R $(CURDIR)/etc/apt /etc
 	$(SUDO) apt update -qq
-	$(SUDO) apt install -qq avahi-daemon build-essential cifs-utils cups curl docker-compose feh firefox-esr flatpak forticlient fwupd fzf gdb-multiarch git gitk gnome-shell htop libreoffice-calc libreoffice-gnome libreoffice-writer libxft-dev libx11-dev ltrace meld nautilus network-manager-openvpn-gnome nmap onedrive opendoas openscad pandoc powershell python3-pwntools python3-pycryptodome python3-venv python3-z3 qemu-system-x86 qemu-user smbclient socat strace texlive-latex-base texlive-latex-extra tldr tshark vim-gtk3 virtualbox-7.1 virt-viewer wireshark zoxide
+	$(SUDO) apt install -qq avahi-daemon build-essential cifs-utils cups curl docker-compose feh firefox-esr flatpak forticlient fwupd fzf gdb-multiarch git gitk gnome-shell htop libreoffice-calc libreoffice-gnome libreoffice-writer libxft-dev libx11-dev ltrace meld nautilus network-manager-openvpn-gnome nmap onedrive opendoas openscad pandoc powershell python3-pwntools python3-pycryptodome python3-venv qemu-system-x86 qemu-user smbclient socat strace texlive-latex-base texlive-latex-extra tldr tshark vim-gtk3 virtualbox-7.1 virt-viewer wireshark zoxide z3
 	flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
 	flatpak install --noninteractive flathub com.prusa3d.PrusaSlicer org.ghidra_sre.Ghidra com.mikrotik.WinBox
 
