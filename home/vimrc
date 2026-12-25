@@ -8,12 +8,20 @@ colorscheme eldar
 
 function TabToggle()
   if &expandtab
+    set tabstop=8
     set shiftwidth=8
     set softtabstop=0
     set noexpandtab
   else
+    set tabstop=4
     set shiftwidth=4
     set softtabstop=4
     set expandtab
   endif
 endfunction
+
+call TabToggle()
+
+nnoremap <F5> :!pio run<CR>
+nnoremap <F6> :!pio run -t upload<CR>
+nnoremap <F7> :!pio device monitor -b 115200<CR>
